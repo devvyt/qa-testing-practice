@@ -28,4 +28,7 @@
 
 **Impact**: Customers looking for the cheapest products see the most expensive ones first, and those looking for the best CO₂ rating see the worst-rated ones. They can still get the right order by choosing the opposite option.
 
-**Notes**: The sort menu is labelled "Sorth" instead of "Sort".
+**Notes**:
+- Selecting `Price (Low - High)` sends a GET request with `sort=price,desc`. It should be `sort=price,asc`: https://api-with-bugs.practicesoftwaretesting.com/products?sort=price,desc&between=price,1&page=0.
+- The other options also send the opposite direction.
+- The sort menu is labelled "Sorth" instead of "Sort".
